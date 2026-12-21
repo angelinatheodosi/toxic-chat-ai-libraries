@@ -1,0 +1,11 @@
+{
+  "model": "TF-IDF word (1-2) + char (3-5) + LogisticRegression",
+  "C": 10,
+  "classes": {
+    "0": "non-toxic",
+    "1": "toxic"
+  },
+  "threshold": 0.5,
+  "trained_on": "train + validation",
+  "sklearn_version": "1.10.0"
+}
